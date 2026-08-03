@@ -41,7 +41,7 @@ Building scalable web applications • Solving DSA problems • Learning System 
 </a>
 
 <a href="https://leetcode.com/u/akanksha_6/">
-<img src="https://skillicons.dev/icons?i=leetcode" />
+<img src="https://assets.leetcode.com/static_assets/public/icons/favicon-96x96.png" width="45"/>
 </a>
 
 <a href="https://www.geeksforgeeks.org/profile/akankshalvbqe/">
