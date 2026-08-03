@@ -23,7 +23,7 @@ Building scalable web applications • Solving DSA problems • Learning System 
 - MERN Stack
 - GenAI Fundamentals
 
-👩‍💻 Solved 200+ DSA Problems (GFG & LeetCode)
+👩‍💻 Solved 300+ DSA Problems
 
 🚀 Looking for Software Development Internship & SDE Opportunities
 
@@ -36,15 +36,15 @@ Building scalable web applications • Solving DSA problems • Learning System 
 
 <p align="left">
 
-<a href="YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/akanksha-lavale-841a20324">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="[https://leetcode.com/akankshalavale6](https://leetcode.com/u/akanksha_6/)">
+<a href="https://leetcode.com/u/akanksha_6/">
 <img src="https://skillicons.dev/icons?i=leetcode" />
 </a>
 
-<a href="[https://auth.geeksforgeeks.org/user/akankshalvbqe](https://www.geeksforgeeks.org/profile/akankshalvbqe)">
+<a href="https://www.geeksforgeeks.org/profile/akankshalvbqe/">
 <img src="https://img.icons8.com/color/48/000000/GeeksforGeeks.png" width="45"/>
 </a>
 
@@ -141,8 +141,8 @@ VS Code extension that helps developers detect errors, improve code quality, and
 
 ## 💻 Coding Profiles
 
-- 🔗 LeetCode: https://leetcode.com/akankshalavale6
-- 🔗 GeeksforGeeks: https://auth.geeksforgeeks.org/user/akankshalvbqe
+- 🔗 LeetCode: https://leetcode.com/u/akanksha_6/
+- 🔗 GeeksforGeeks: https://www.geeksforgeeks.org/profile/akankshalvbqe/
 
 ---
 
