@@ -40,11 +40,11 @@ Building scalable web applications • Solving DSA problems • Learning System 
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="https://leetcode.com/akankshalavale6">
+<a href="[https://leetcode.com/akankshalavale6](https://leetcode.com/u/akanksha_6/)">
 <img src="https://skillicons.dev/icons?i=leetcode" />
 </a>
 
-<a href="https://auth.geeksforgeeks.org/user/akankshalvbqe">
+<a href="[https://auth.geeksforgeeks.org/user/akankshalvbqe](https://www.geeksforgeeks.org/profile/akankshalvbqe)">
 <img src="https://img.icons8.com/color/48/000000/GeeksforGeeks.png" width="45"/>
 </a>
 
