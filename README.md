@@ -1,20 +1,165 @@
 <h1 align="center">Hi 👋, I'm Akanksha Lavale</h1>
-<h3 align="center">A passionate student </h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=akankshalavale&label=Profile%20views&color=0e75b6&style=flat" alt="akankshalavale" /> </p>
+<h3 align="center">
+Final Year Computer Engineering Student | Full Stack Developer | Problem Solver
+</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=akankshalavale" alt="akankshalavale" /></a> </p>
-
-- 📫 How to reach me **akankshalavale@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/akanksha lavale" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akanksha lavale" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/akankshalavale6" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="akankshalavale6" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/akankshalvbqe" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="akankshalvbqe" height="30" width="40" /></a>
+<p align="center">
+Building scalable web applications • Solving DSA problems • Learning System Design
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=akankshalavale&show_icons=true&locale=en" alt="akankshalavale" /></p>
+## 👩‍💻 About Me
+
+🎓 Final Year B.E. Computer Engineering Student
+
+💻 Passionate about Full Stack Development and Software Engineering
+
+🌱 Currently learning
+- Data Structures & Algorithms
+- System Design
+- SQL & DBMS
+- MERN Stack
+- GenAI Fundamentals
+
+👩‍💻 Solved 200+ DSA Problems (GFG & LeetCode)
+
+🚀 Looking for Software Development Internship & SDE Opportunities
+
+📫 Email:
+**akankshalavale@gmail.com**
+
+---
+
+## 🌐 Connect with Me
+
+<p align="left">
+
+<a href="YOUR_LINKEDIN">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+<a href="https://leetcode.com/akankshalavale6">
+<img src="https://skillicons.dev/icons?i=leetcode" />
+</a>
+
+<a href="https://auth.geeksforgeeks.org/user/akankshalvbqe">
+<img src="https://img.icons8.com/color/48/000000/GeeksforGeeks.png" width="45"/>
+</a>
+
+</p>
+
+---
+
+# 🚀 Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,python,javascript,typescript,java" />
+</p>
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+</p>
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,firebase" />
+</p>
+
+---
+
+# 📌 Featured Projects
+
+### 📚 1Night Study App
+
+Android application that helps students prepare for exams through organized notes and important questions.
+
+**Tech**
+- React Native
+- Node.js
+- MongoDB
+
+---
+
+### 🚗 AutoExplorer
+
+A modern car marketplace with filtering, authentication and responsive UI.
+
+**Tech**
+- Next.js
+- TypeScript
+- Tailwind CSS
+- MongoDB
+
+---
+
+### 💻 AI Fixer VSCode Extension
+
+VS Code extension that helps developers detect errors, improve code quality, and increase productivity.
+
+---
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=akankshalavale&show_icons=true&theme=tokyonight)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=akankshalavale&theme=tokyonight)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=akankshalavale&layout=compact&theme=tokyonight)
+
+---
+
+## 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=akankshalavale&theme=algolia&no-frame=true&margin-w=15)
+
+---
+
+## 📈 Contribution Graph
+
+![](https://github-readme-activity-graph.vercel.app/graph?username=akankshalavale&theme=tokyo-night)
+
+---
+
+## 💻 Coding Profiles
+
+- 🔗 LeetCode: https://leetcode.com/akankshalavale6
+- 🔗 GeeksforGeeks: https://auth.geeksforgeeks.org/user/akankshalvbqe
+
+---
+
+## 🏅 Achievements
+
+🏆 100 Days LeetCode Badge
+
+🏆 Active Open Source Learner
+
+🏆 Building Real World MERN Projects
+
+---
+
+## ⚡ Fun Fact
+
+> I enjoy solving coding challenges and building applications that solve real-world problems.
+
+---
+
+![](https://komarev.com/ghpvc/?username=akankshalavale&label=Profile+Views&color=0e75b6&style=flat)
